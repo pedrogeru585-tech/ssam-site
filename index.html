@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SSAM Korean Steakhouse | Brasília</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+ 
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-text"><br>SSAM</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="cardapio.pdf" target="_blank">Cardápio</a></li>
+      <li><a href="#reservas">Reservas</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+ 
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Churrasco Coreano Autêntico em Brasília</p>
+      <h1 class="hero-title">
+        Uma experiência<br>
+        <em>além do sabor</em>
+      </h1>
+      <p class="hero-sub">Cortes nobres grelhados na sua mesa. Tradição coreana no coração do Plano Piloto.</p>
+      <div class="hero-cta">
+        <a href="#reservas" class="btn-primary">Reserve sua mesa</a>
+        <a href="#cardapio" class="btn-ghost">Ver cardápio</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+ 
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-text">
+          <span class="section-label">Nossa História</span>
+          <h2>O churrasco coreano<br>do jeito certo</h2>
+          <p>O SSAM Korean Steakhouse trouxe para Brasília a autêntica experiência do <em>gogigui</em> — a arte coreana de grelhar carnes diretamente na mesa, cercado de amigos, sabores e tradição.</p>
+          <p>Localizado no Bonaparte Hotel, na Asa Sul, nosso restaurante une a qualidade dos melhores cortes ao ritual único da culinária coreana: você é o chef da sua própria experiência.</p>
+          <div class="sobre-stats">
+            <div class="stat">
+              <span class="stat-num"></span>
+              <span class="stat-label"></span>
+            </div>
+            <div class="stat">
+              <span class="stat-num"></span>
+              <span class="stat-label"></span>
+            </div>
+            <div class="stat">
+              <span class="stat-num"></span>
+              <span class="stat-label"></span>
+            </div>
+          </div>
+        </div>
+        <div class="sobre-visual">
+<div class="visual-card">
+<img src="logo.png" alt="SSAM Korean Steakhouse" style="width: 100%; height: 100%; object-fit: cover; mix-blend-mode: lighten;" />
+</div>
+          <div class="horarios-card">
+            <h4>Horários</h4>
+            <ul>
+              <li><span>Ter – Sáb</span><span>12h–15h | 19h–22h</span></li>
+              <li><span>Domingo</span><span>12h–16h</span></li>
+              <li><span>Segunda</span><span class="fechado">Fechado</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- RESERVAS -->
+  <section class="reservas" id="reservas">
+    <div class="container">
+      <div class="reservas-grid">
+        <div class="reservas-text">
+          <span class="section-label">Agende sua visita</span>
+          <h2>Reserve<br>sua mesa</h2>
+          <p>Garanta seu lugar e venha viver a experiência completa do churrasco coreano. Atendemos grupos de todos os tamanhos.</p>
+          <div class="reservas-info">
+            <div class="info-item">
+              <span class="info-icon">📍</span>
+              <span>SHS Qd.2 Bl.J, Térreo<br>Bonaparte Hotel, Asa Sul</span>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">📱</span>
+              <span>Reservas via WhatsApp<br>ou formulário ao lado</span>
+            </div>
+          </div>
+        </div>
+        <div class="reservas-form-wrap">
+          <form class="reservas-form" id="reservaForm">
+            <div class="form-group">
+              <label>Nome completo</label>
+              <input type="text" placeholder="Seu nome" required />
+            </div>
+            <div class="form-group">
+              <label>WhatsApp</label>
+              <input type="tel" placeholder="(61) 9 0000-0000" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Data</label>
+                <input type="date" required />
+              </div>
+              <div class="form-group">
+                <label>Horário</label>
+                <select required>
+                  <option value="">Selecione</option>
+                  <option>12h00</option>
+                  <option>12h30</option>
+                  <option>13h00</option>
+                  <option>19h00</option>
+                  <option>19h30</option>
+                  <option>20h00</option>
+                  <option>20h30</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Número de pessoas</label>
+              <select required>
+                <option value="">Selecione</option>
+                <option>1–2 pessoas</option>
+                <option>3–4 pessoas</option>
+                <option>5–6 pessoas</option>
+                <option>7+ pessoas</option>
+              </select>
+            </div>
+            <button type="submit" class="btn-primary full">Solicitar reserva</button>
+            <p class="form-note">Nossa equipe confirmará sua reserva pelo WhatsApp em até 2h.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- CONTATO -->
+  <section class="contato" id="contato">
+    <div class="container">
+      <div class="contato-grid">
+        <div class="contato-info">
+          <span class="section-label">Onde estamos</span>
+          <h2>Contato</h2>
+          <ul class="contato-lista">
+            <li>
+              <span class="c-icon">📍</span>
+              <div>
+                <strong>Endereço</strong>
+                <p>SHS Qd.2 Bl.J, Térreo, Bonaparte Hotel<br>Asa Sul, Brasília – DF, 70322-901</p>
+              </div>
+            </li>
+            <li>
+              <span class="c-icon">🕐</span>
+              <div>
+                <strong>Horários</strong>
+                <p>Ter–Sáb: 12h–15h | 19h–22h<br>Dom: 12h–16h | Seg: Fechado</p>
+              </div>
+            </li>
+            <li>
+              <span class="c-icon">📱</span>
+              <div>
+                <strong>Instagram</strong>
+                <p><a href="https://instagram.com/ssam.coreia" target="_blank">@ssam.coreia</a></p>
+              </div>
+            </li>
+          </ul>
+          <div class="social-links">
+            <a href="https://instagram.com/ssam.coreia" target="_blank" class="btn-ghost">Instagram</a>
+            <a href="https://www.ifood.com.br" target="_blank" class="btn-ghost">iFood</a>
+          </div>
+        </div>
+        <div class="mapa-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3839.2!2d-47.9!3d-15.79!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sSHS+Qd.2+Bl.J%2C+Bonaparte+Hotel%2C+Asa+Sul%2C+Bras%C3%ADlia!5e0!3m2!1spt-BR!2sbr!4v1"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="logo-text footer-logo"><br>SSAM</span>
+        <p>© 2025 SSAM Korean Steakhouse · Brasília, DF</p>
+        <p>Churrasco coreano autêntico.</p>
+      </div>
+    </div>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
