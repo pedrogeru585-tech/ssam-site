@@ -75,7 +75,7 @@ form?.addEventListener('submit', (e) => {
  
   // Abre WhatsApp com a mensagem pré-preenchida
   // Substitua o número abaixo pelo WhatsApp real do restaurante
-  window.open(`https://wa.me/5561992759085?text=${msg}`, '_blank');
+  window.open(`https://wa.me/5561983133033?text=${msg}`, '_blank');
 });
  
 // --- Active link no scroll ---
